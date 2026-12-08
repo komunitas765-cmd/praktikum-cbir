@@ -1,0 +1,5 @@
+python-cbir/venv/
+python-cbir/__pycache__/
+laravel-cbir/vendor/
+laravel-cbir/node_modules/
+laravel-cbir/.env
